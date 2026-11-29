@@ -74,3 +74,7 @@ export async function submitContactForm(formData: FormData) {
   }
 }
 
+export async function submitContactFormAction(formData: FormData): Promise<void> {
+  await submitContactForm(formData);
+}
+

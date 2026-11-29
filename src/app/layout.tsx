@@ -15,7 +15,7 @@ const ubuntu = Ubuntu({
 
 export const metadata: Metadata = {
   title: "Thejas R | Digital Showcase",
-  description: "Personal portfolio website for Aishwarya K M, showcasing skills, experience, and projects.",
+  description: "Portfolio of Thejas R, a full-stack software engineer specializing in React, Next.js, Node.js, and PostgreSQL.",
 };
 
 export default function RootLayout({

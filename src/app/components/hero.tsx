@@ -11,11 +11,11 @@ export function Hero() {
       <h2 className="mt-2 text-xl font-semibold text-primary sm:text-2xl lg:text-3xl">
         <TypeAnimation
           sequence={[
-            'Software Developer',
+            'Software Engineer',
             2000,
             'Fullstack Developer',
             2000,
-            'Python Developer',
+            'MERN Stack Developer',
             2000
           ]}
           speed={50}
@@ -23,11 +23,11 @@ export function Hero() {
         />
       </h2>
       <p className="mt-4 max-w-md text-lg text-muted-foreground lg:text-xl">
-        I build accessible, pixel-perfect digital experiences for the web, focusing on robust engineering and thoughtful design.
+        I build scalable full-stack applications with React, Next.js, Node.js, and PostgreSQL—from responsive interfaces to secure APIs and database architecture.
       </p>
       <div className="mt-8 flex flex-row items-center gap-4">
         <Link
-          href="/Thejas.R.pdf"
+          href="/Thejas-2026.pdf"
           target="_blank"
           rel="noopener noreferrer"
           download

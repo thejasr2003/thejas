@@ -4,7 +4,38 @@ import Link from "next/link";
 import Image from "next/image";
 import { ExternalLink } from "lucide-react";
 
-const projectsData = [
+type Project = {
+  title: string;
+  description: string;
+  technologies: string[];
+  githubLink?: string;
+  liveLink?: string;
+  imageSrc?: string;
+  imageAlt?: string;
+  dataAiHint?: string;
+};
+
+const projectsData: Project[] = [
+  {
+    title: "Human Resource Management System",
+    description: "Developed an enterprise HRMS covering employee management, attendance, leave, payroll, company policies, departments, roles, document access, and workforce reporting. Implemented JWT authentication, role-based access, real-time dashboards, and optimized relational data models.",
+    technologies: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "Tailwind CSS", "Material UI", "JWT", "RBAC"],
+  },
+  {
+    title: "Rental Management System",
+    description: "Contributed to an end-to-end platform for managing projects, customers, equipment rentals, quotations, scheduling, invoices, payments, and automated billing workflows, with secure access and efficient backend APIs.",
+    technologies: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "REST APIs"],
+  },
+  {
+    title: "Admin Management System",
+    description: "Built a secure enterprise administration platform with user management, activity tracking, dashboard analytics, and system operations. Improved performance with server-side rendering, pagination, lazy loading, and efficient APIs.",
+    technologies: ["React", "Next.js", "TypeScript", "PostgreSQL", "Prisma", "REST APIs"],
+  },
+  {
+    title: "Sports Academy Management Platform",
+    description: "Developed a multi-role platform for administrators, coaches, and athletes with coaching-session and tournament bookings, facility management, and analytics for revenue, bookings, athlete performance, and engagement.",
+    technologies: ["React.js", "Next.js", "PostgreSQL", "Prisma", "RBAC"],
+  },
   {
     title: "Sanjeevani ChatBot",
     description:
@@ -92,6 +123,7 @@ export function Projects() {
           >
             <div className="absolute -inset-x-4 -inset-y-4 z-0 hidden rounded-xl transition motion-reduce:transition-none lg:-inset-x-6 lg:block lg:group-hover:bg-muted/25 dark:lg:group-hover:bg-accent/5 lg:group-hover:shadow-lg"></div>
 
+            {project.imageSrc && (
             <div className="z-10 mb-4">
               <Link
                 href={project.githubLink || "#!"}
@@ -102,14 +134,15 @@ export function Projects() {
               >
                 <Image
                   src={project.imageSrc}
-                  alt={project.imageAlt}
+                  alt={project.imageAlt || `${project.title} screenshot`}
                   width={200}
                   height={120}
                   className="w-full h-auto object-cover transition-transform duration-500 group-hover:scale-105"
-                  data-ai-hint={project.dataAiHint}
+                  data-ai-hint={project.dataAiHint || "web application"}
                 />
               </Link>
             </div>
+            )}
 
             <div className="z-10 text-center">
               <h3 className="font-medium leading-snug text-foreground">

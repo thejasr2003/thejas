@@ -7,7 +7,7 @@ import { Linkedin, Github, Mail, Phone } from "lucide-react";
 import { Input } from "../../components/ui/input";
 import { Textarea } from "../../components/ui/textarea";
 
-import { submitContactForm } from "../action";
+import { submitContactFormAction } from "../action";
 
 export interface InputProps {
   name: string;
@@ -32,7 +32,7 @@ export function Contact() {
         {/* Contact Form */}
         <div className="mx-auto max-w-md">
           {/* The action prop now directly uses the imported server action */}
-          <form action={submitContactForm} className="space-y-4">
+          <form action={submitContactFormAction} className="space-y-4">
             <div>
               <label htmlFor="name" className="sr-only">Name</label>
               <Input type="text" id="name" name="name" placeholder="Your Name" required />
@@ -50,11 +50,11 @@ export function Contact() {
         </div>
 
         <div className="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-6 mb-4 mt-10">
-          <a href="mailto:kmaishwaryaa@gmail.com" className="flex items-center space-x-2 text-muted-foreground hover:text-primary transition-colors" target="_blank" rel="noopener noreferrer">
+          <a href="mailto:thejasr2003@gmail.com" className="flex items-center space-x-2 text-muted-foreground hover:text-primary transition-colors" target="_blank" rel="noopener noreferrer">
             <Mail className="h-5 w-5" />
             <span>thejasr2003@gmail.com</span>
           </a>
-          <a href="tel:+919686498135" className="flex items-center space-x-2 text-muted-foreground hover:text-primary transition-colors" target="_blank" rel="noopener noreferrer">
+          <a href="tel:+918618204595" className="flex items-center space-x-2 text-muted-foreground hover:text-primary transition-colors" target="_blank" rel="noopener noreferrer">
             <Phone className="h-5 w-5" />
             <span>+91 8618204595</span>
           </a>

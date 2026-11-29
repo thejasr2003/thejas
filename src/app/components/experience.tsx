@@ -9,15 +9,16 @@ import { ExternalLink } from "lucide-react";
 
 const experienceData = [
   {
-    title: "Intern",
+    title: "Software Engineer",
     company: "WizzyBox Pvt.Ltd",
     date: "Feb 2025 - Present",
     description: [
-      "Working as a Python Developer, contributing to backend development and automation tasks.",
-      "Collaborating with the team to enhance system performance and implement new features.",
-      "Utilizing technologies such as Python, Django, SQL.",
+      "Develop and deploy scalable full-stack applications using React.js, Node.js, and Express.js.",
+      "Design RESTful APIs and scalable database schemas for efficient data handling.",
+      "Implement secure JWT authentication and role-based access control for multi-user systems.",
+      "Build dynamic admin dashboards that streamline internal operations and data management.",
     ],
-    skills: ["Python", "React.js","Django", "Next.js","SQL", "Backend Development", "Automation"],
+    skills: ["React.js", "Next.js", "Node.js", "Express.js", "PostgreSQL", "Prisma", "REST APIs", "JWT", "RBAC"],
     link: "https://github.com/thejasr2003?tab=repositories", 
   },
   {

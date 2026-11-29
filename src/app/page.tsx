@@ -196,13 +196,13 @@ export default function Home() {
               </ul>
             </nav>
             <div className="flex items-center space-x-5 mb-6">
-              <Link href="https://github.com/AISHWARYA-KM" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <Link href="https://github.com/thejasr2003" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
                 <Github className="h-5 w-5 text-muted-foreground hover:text-primary transition-colors" />
               </Link>
-              <Link href="https://www.linkedin.com/in/aishwarya-k-m-187059299/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <Link href="https://www.linkedin.com/in/thejas-r-423b79264/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
                 <Linkedin className="h-5 w-5 text-muted-foreground hover:text-primary transition-colors" />
               </Link>
-              <Link href="mailto:kmaishwaryaa@gmail.com" aria-label="Email">
+              <Link href="mailto:thejasr2003@gmail.com" aria-label="Email">
                 <Mail className="h-5 w-5 text-muted-foreground hover:text-primary transition-colors" />
               </Link>
             </div>

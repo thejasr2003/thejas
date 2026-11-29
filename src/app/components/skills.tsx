@@ -1,5 +1,5 @@
 import { Section } from "./section";
-import { Database, Atom, Braces, Server } from "lucide-react"; 
+import { Database, Atom, Braces, Server, GitBranch, Cloud } from "lucide-react";
 import Link from "next/link";
 import type { SVGProps } from "react";
 
@@ -26,6 +26,12 @@ const skillsToDisplay = [
   { name: "SQL", Icon: Database, websiteUrl: "https://en.wikipedia.org/wiki/SQL" },
   { name: "Next.js", Icon: Atom, websiteUrl: "https://nextjs.org/" }, // Using Atom icon for Next.js
   { name: "Prisma", Icon: Database, websiteUrl: "https://www.prisma.io/" }, // Using Database icon for Prisma
+  { name: "TypeScript", Icon: Braces, websiteUrl: "https://www.typescriptlang.org/" },
+  { name: "Express.js", Icon: Server, websiteUrl: "https://expressjs.com/" },
+  { name: "PostgreSQL", Icon: Database, websiteUrl: "https://www.postgresql.org/" },
+  { name: "MongoDB", Icon: Database, websiteUrl: "https://www.mongodb.com/" },
+  { name: "Git & GitHub", Icon: GitBranch, websiteUrl: "https://github.com/" },
+  { name: "CI/CD & Vercel", Icon: Cloud, websiteUrl: "https://vercel.com/" },
 ];
 
 export function Skills() {
